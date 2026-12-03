@@ -1,0 +1,84 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Thin Formal Letter
+% LaTeX Template
+% Version 2.0 (7/2/17)
+%
+% requires
+% XeTex ==> pdf
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%----------------------------------------------------------------------------------------
+%	DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\documentclass[11pt]{letter} % 
+
+\usepackage{geometry} % Required for adjusting page dimensions
+
+%\longindentation=0pt % Un-commenting this line will push the closing "Sincerely," to the left of the page
+
+\geometry{
+	paper=letterpaper, % Change to letterpaper for US letter
+	top=1in, % Top margin
+	bottom=0.5in, % Bottom margin
+	left=0.75in, % Left margin
+	right=0.75in, % Right margin
+	%showframe, % Uncomment to show how the type block is set on the page
+}
+
+\usepackage[T1]{fontenc} % Output font encoding for international characters
+\usepackage[utf8]{inputenc} % Required for inputting international characters
+\usepackage{graphicx}
+\usepackage{microtype} % Improve justification
+
+%\usepackage{stix} % Use the Stix font by default
+
+
+
+%----------------------------------------------------------------------------------------
+%	YOUR NAME & ADDRESS SECTION
+%----------------------------------------------------------------------------------------
+
+%\signature{Bruce D. Marron, M.S.} %
+
+\address{Ciudad de Mexico} % Your address and phone number
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+\vspace{-10cm}
+%----------------------------------------------------------------------------------------
+%	ADDRESSEE SECTION
+%----------------------------------------------------------------------------------------
+
+\begin{letter}{Lic. Luis Enrique Abúndez Torres \\
+Dirección Interpretatción, UTECA CDMX \\
+Roma Norte, Cuauhtémoc CP 06760} % Name/title of the addressee
+
+%----------------------------------------------------------------------------------------
+%	LETTER CONTENT SECTION
+%----------------------------------------------------------------------------------------
+
+\opening{Estimado Luis Enrique,}
+
+Muchisimas gracias para todo su apoyo durante mis dos años como maestro de inglés aquí en UTECA. Desafortunadamente, este cuatrimestre (27-1) será mi último dando clases en UTECA. Estoy diseñando un curriculum en "geospatial analysis for agroecology" con el propósito de obtener un puesto en la Universidad de Medio Ambiente con sede en Valle de Bravo. Es bastante dificil hacerlo! Y tengo que dedicarme tiempo completo a éste tarea.\\
+
+Les agredezco a todos de UTECA para una experiencia increíble y inovidable, y un abrazo fuerte a la administración y los estudiantes por darme la oportunidad.
+ 
+Sinceremente,\\
+\includegraphics[scale=.7]{graphics/MySignature.jpeg}\\
+Bruce D. Marron, M.S.\\
+marron.bruce.mx@gmail.com \\
+55 4190 9628
+
+%\vspace{2\parskip} % Extra whitespace for aesthetics
+
+%\ps{P.S. You can find additional information attached to this letter.} 
+
+%\encl{Copyright permission form} % 
+
+%----------------------------------------------------------------------------------------
+
+\end{letter}
+ 
+\end{document}
