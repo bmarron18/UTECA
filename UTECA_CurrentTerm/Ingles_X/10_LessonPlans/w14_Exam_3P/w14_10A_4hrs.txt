@@ -1,26 +1,17 @@
                             LESSON PLAN  (4 hrs)
 
 Docente:        Bruce D. Marron
-Ciclo:          26-3
+Ciclo:          27-1
 Materia:        Inglés X
 Curso:          IT1044
 Licenciatura:   Interpretación y Traducción
-Grupo:          10A
+
 
 
 #####################
-HW_13  [Prep for Final Exam]
+NO HW !!
 
-The final exam is a take-home exam. It consists solely in two tasks: i) generating a professional resume/CV, and ii) writing a cover letter for a job that you are interested in. Your resume/CV must be a professional document ideally produced with the help of an Overleaf template. Your cover letter must be a professionally formatted document that follows the general guidelines for cover letters and is geared to a specific position at a specific organization. You may select a job post from an online job site or select a desired position from an organization that you are interested in working for.  Both documents must be written in English. For more information, see the attached document, "FinalExam_Marron_Ingles-X.pdf"
-
---- Task 1
-Complete your final resume / CV. You will submit your final CV as part of the Final Exam. 
-
---- Task 2
-Complete your cover letter  You will submit your completed cover letter as part of the Final Exam.
-
-
-###############################################################
+#########################
 
 
 
@@ -78,45 +69,76 @@ https://taoism.net/tao-te-ching-online-translation/
 %%%%%%%%%%%%%	Content	%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 -------------
-Exam 3P (Thurs)
+Exam 3P
 
 
----------------
-** Resumes
-** Job Sites and Tracking
-** Cover Letters
-** Interview
-
-** Finish "Brave New World" by Aldous Huxley
-	Summaries and Topics
-		Student responses
-		“UTECA_StudyGuide_Brave-New-World.txt.
 
 
-------------
+Finish "Brave New World" by Aldous Huxley
+---------------------------------------
+Summaries and Topics
+	Student responses
+	“UTECA_StudyGuide_Brave-New-World.txt.
+
+
 ###########
-SNL
-########
+Chapter 11
+###########
+Summary:
+Bernard becomes fashionable because everyone wants to see “the Savage,” but John dislikes being shown off. Bernard brags about his new popularity, which annoys Helmholtz. John visits places like Eton and a feelie and finds the culture shallow and controlled. Mustapha Mond quietly censors science and art to keep order. Linda is kept on soma in the Hospital for the Dying, slipping away from reality.
 
-"Courtroom"
- https://www.youtube.com/watch?v=6F8mJZkP-Hg
- 
-"Diner Lobster"
- https://www.youtube.com/watch?v=Pj-D0jc17D0
-
-Celebrity Jeopardy!: Robin Williams, Catherine Zeta-Jones & Sean Connery 
- https://www.youtube.com/watch?v=8Zq3KCBed5Q
- 
-Close Encounter (a bit off color)
-https://www.youtube.com/watch?v=PfPdYYsEfAE
-
-Protective Mom
+Major Topics:
+- Celebrity and the commodification of difference: John becomes a consumable curiosity, turning critique into a fashion that reinforces the market.
+- Addiction as policy: Linda’s perpetual soma-holiday exemplifies institutionalized escapism that substitutes anesthesia for care.
+- Art’s unintelligibility under technocracy: The culture’s inability to receive Shakespeare signals the incompatibility of complex art with engineered affect.
 
 
-----------------------
-Brave New World
+###########
+Chapter 12
+############
+Summary:
+Bernard throws a party and promises to present John, but John refuses to come out, humiliating Bernard in front of important guests, including the Arch-Community-Songster. Bernard’s popularity collapses. Meanwhile, Helmholtz and John bond over poetry, especially Shakespeare. Helmholtz laughs at parts he finds silly, but he respects John’s passion for language, while Bernard grows jealous.
+
+Major Topics:
+- Ephemerality of status: Bernard’s rise and fall expose fame as a function of novelty and supply-demand rather than virtue or insight.
+- Fellowship through outlawed meaning: Helmholtz and John’s bond forms around proscribed language, suggesting that genuine community requires risk and shared depth.
+- Envy and smallness under mass culture: Petty rivalries thrive where higher aims are unavailable or punished, shrinking the moral horizon.
 
 
+###########
+Chapter 13
+###########
+Summary:
+Lenina is confused by her strong feelings for John and decides to visit him and show her desire openly, as her society teaches. John declares his love in romantic terms and speaks of marriage, which she finds strange. When Lenina tries to seduce him, he becomes upset, calls her terrible names, and demands she leave. A call then comes about Linda’s condition, pulling John away.
+
+Major Topics:
+- Eros vs. conditioning: Lenina’s scripted sexuality collides with John’s ethics of commitment, dramatizing incommensurable erotic grammars.
+- Consent and misrecognition: Each reads the other through incompatible cultural codes, showing how desire becomes coercive when language and norms diverge.
+- Pathology of intimacy: A society that dissolves bonds cannot metabolize refusal, turning a private encounter into crisis.
+
+############
+Chapter 14
+############
+Summary:
+John goes to the Hospital for the Dying to see Linda. The ward is calm, bright, and full of children being conditioned not to fear death. Linda is drugged and mistakes John for someone else, then dies without recognizing him. The nurses are more worried about upsetting the children than about John’s grief. When the children mock, John lashes out in anger and sorrow.
+
+Major Topics:
+- Managed dying: The hospital’s cheerful efficiency eradicates mourning, reducing death to a hygienic endpoint in a service pipeline.
+- Deconditioning grief: Children’s field trip through the ward normalizes death as spectacle, severing compassion from experience.
+- Maternal bond as resistant affect: John’s grief testifies to attachments irreducible to utility, indicting the system’s affective poverty.
+
+############
+Chapter 15
+############
+Summary:
+Leaving the hospital, John sees Deltas lined up for their daily soma. He tries to stop them, calling the drug a poison and throwing the ration out the window. A riot breaks out. Helmholtz arrives and sides with John, while Bernard hesitates, torn between fear and loyalty. Police use calming tools and more soma to end the chaos. John, Helmholtz, and Bernard are arrested.
+
+Major Topics:
+- Freedom against pharmacology: John’s attack on soma distribution dramatizes the conflict between negative liberty and chemically enforced contentment.
+- Crowd pacification technologies: Musical and chemical tools model a politics of sedation rather than persuasion.
+- Revolutionary rhetoric’s limits: Without institutional pathways, moral appeals devolve into riot and are easily neutralized.
+
+p. 166
 
 ###########
 Chapter 16
@@ -163,8 +185,6 @@ Major Topics:
 
 
 
---- Coming up
-		
 
 
 

@@ -4,14 +4,47 @@
 HW 3P
 #########
 
-HW_13 Prep for Final Exam
-The final exam is a take-home exam. It consists solely in two tasks: i) generating a professional resume/CV, and ii) writing a cover letter for a job that you are interested in. Your resume/CV must be a professional document produced with the help of an Overleaf template. That is, your resume will be built in LaTex using the Overleaf website and downloaded as a .pdf file. It is recommended that you save a copy of the .tex file for your records. Your cover letter must be a professionally formatted document that follows the general guidelines for cover letters and is geared to a specific position at a specific organization. You may select a job post from an online job site or select a desired position from an organization that you are interested in working for.  Both documents must be written in English. For more information, see the attached document, "FinalExam_Marron_Ingles-X.pdf"
+** HW_13 [Due: 08 Dec 2026][Due: 09 Dec 2026]	LAST ONE!!
 
 --- Task 1
-Complete your final resume / CV. You will submit your final CV as part of the Final Exam. 
+Refine, revise, and finalize a) your (LaTex-based) resume, and b) your cover letter for submission during final exam week. If you would like feedback on these documents before you submit them for the Final, please give me a printed (draft) copy by 03 December 2026.
 
 --- Task 2
-Complete your cover letter  You will submit your completed cover letter as part of the Final Exam.
+Finish reading "Brave New World" and write a very short opinion piece about the novel. That is, What struck you most about the story? Is the story predictive? Is the story dystopian? How do you perceive the novel living in the "future" of 2026? Your response should be at least 300 words (about one-half of a page).
+
+
+
+
+--- Study Guide Exam 3P (open book)
+ T1
+ 	(1) Charlie Chaplin’s silent films helped people laugh during hard times. For example, his film, Modern Times used satire and slapstick to highlight the dark realities of modern industrialization. Why is humor an antidote for misery? Or is it?
+    (2) Many of the skits by Monty Python and Saturday Night Live inject zany characters or situations into an otherwise “normal” world. In these skits some actors must play it straight while others “go off the deep end.” Why is watching outlandish and silly behavior in the face of the status quo enjoyable? Or is it?
+
+T2
+   	Chinese culture is steeped in Taoism. At the source of Taoism are the writings of the legendary Lao Tzu as compiled in the text,  Tao Te Ching. Although we read only the first few chapters of the Tao Te Ching, what struck you as significant in these passages?
+	
+T3
+	Brave New World by Aldous Huxley is a blueprint for one type of possible future for humanity. While generally classified as dystopian, there are certainly utopian elements to be found in this novel, such as environmental stewardship and a stable population (the society vehemently recycles and ecosystem collapse is not an issue; Nature is doing alright.) There may be other benefits as well depending, of course, on one’s personal predilections and tastes (unfettered access to drugs and sex, for example). From the list of topics below select one topic and if possible, comment on both the dystopian aspects of the topic as well as the utopian aspects of the topic. You may decide, however, that the topic can be seen in only one way.
+
+    1.  Asceticism vs. managed pleasure: John’s embrace of hardship asserts value in constraints and striving, framing meaning as earned rather than dispensed.
+    2. Censorship of science: The Controller’s admission that inquiry is curtailed reveals stability’s dependence on strategic ignorance.
+    3. Islands as heterotopias: Exile communities function as pressure valves, preserving dissent in quarantine to protect the core.
+    4. Managed dying: The hospital’s cheerful efficiency eradicates mourning, reducing death to a hygienic endpoint in a service pipeline
+    5. Eros vs. conditioning: Lenina’s scripted sexuality collides with John’s ethics of commitment, dramatizing incommensurable erotic grammars
+    6. Addiction as policy: Linda’s perpetual soma-holiday exemplifies institutionalized escapism that substitutes anesthesia for care.
+    7. Spectacle justice: Public humiliation replaces due process, making governance a theater of shame that disciplines through collective voyeurism.
+    8. Conformity enforced by exile: Administrative threats expose the soft authoritarianism underpinning “happiness,” where deviance is exported rather than debated.
+    9. Ritualized pseudo-spirituality: The Solidarity Service commodifies transcendence into synchronized intoxication, simulating community while neutralizing individuality.
+    10. Aesthetic anesthesia: Synthetic entertainments domesticate the sublime, replacing difficult feeling with orchestrated euphoria
+    11. Ritualized pseudo-spirituality: The Solidarity Service commodifies transcendence into synchronized intoxication, simulating community while neutralizing individuality.
+    12. Soma and flight from authenticity: The chemical shortcut to contentment functions as a prophylactic against self-knowledge and sustained reflection.
+    13. Sex as social glue: Promiscuity is normalized as a civic duty, transforming eros into a regulatory mechanism that dissipates private loyalties.
+    14. Infantilization as policy: Moral education stabilizes society by arresting moral development, keeping citizens in a perpetual, cheerful immaturity.
+    15. Technocratic biopolitics: The state exerts control at the level of life itself—gametogenesis, gestation, and psychological “predestination”—revealing a society where political power is exercised through biological design rather than law or tradition.
+
+
+
+NB. Marron's modified APA format applies (see Class Materials in Teams). Copies must be submitted to Teams in PDF format or printed and given directly to the instructor. Students should save copies of all assignments in PDF format.
 
 
 
