@@ -1,3 +1,4 @@
+
 UTECA
 Universidad Tecnologia Americana
 Viaducto Presidente Miguel Alemán #255
@@ -42,6 +43,7 @@ ENCARGADOS DE CLÚSTER 1
 --- direccion academico
 Director: Lic. Luis Enrique Abúndez Torres
 direccioninterpretacion@uteca.edu.mx
+55 4158 1880 (personal)
 
 LICENCIATURAS 	
 IRP
@@ -71,6 +73,7 @@ pedagogia@uteca.edu.mx
 Ayde Vargas Méndez 		
 avargas@uteca.edu.mx
 
+
 ############
 UTECA Online
 #############
@@ -85,35 +88,6 @@ rector.online@uteca.edu.mx 		????
 Armando Valdez Contreras
 tutoria online
 tutoriaonline@uteca.edu.mx
-
-
-
-
-
-#############
-Employment Docs
-###############
-
-Perfil académico
-	-Acta de nacimiento
-	-Título profesional
-	-Cédula profesional
-	-Constancia de cursos					<==  Documento emitido tras la realización de un cursootorgada por la propia Secretaría o la instancia capacitadora
-	-Comprobante de trabajos anteriores
-	-CURP
-	-RFC
-	-Certificaciones del idioma
-
-Perfil contable
-	-Constancia de situación fiscal (el régimen fiscal puede ser: profesionista independiente con actividad empresarial o RESICO).
-	-Opinión del complimiento de contribuyentes en POSITIVO.
-	-Estado de cuenta que muestre el número de cuenta bancaria y CLABE (favor de ocultar la información confidencial como fondos de la cuenta)
-	-Comprobante de domicilio, no mayor a 3 meses.
-	-INE o Pasaporte
-
-
-24 hrs / wk * 180/hr = 4320 wk
-18 hrs / wk * 180/hr = 3240 wk * 4 wk/ mo = 12960 mo
 
 
 
